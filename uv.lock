@@ -1,0 +1,54 @@
+version = 1
+revision = 2
+requires-python = ">=3.6"
+resolution-markers = [
+    "python_full_version >= '3.8.1'",
+    "python_full_version >= '3.6.2' and python_full_version < '3.8.1'",
+    "python_full_version < '3.6.2'",
+]
+
+[[package]]
+name = "better-than-dishka"
+version = "9999.0.0"
+source = { editable = "." }
+dependencies = [
+    { name = "punq", version = "0.5", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.6.2'" },
+    { name = "punq", version = "0.6.2", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.6.2' and python_full_version < '3.8.1'" },
+    { name = "punq", version = "0.7.0", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.8.1'" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "punq", specifier = ">=0.5" }]
+
+[[package]]
+name = "punq"
+version = "0.5"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version < '3.6.2'",
+]
+sdist = { url = "https://files.pythonhosted.org/packages/08/32/bdee39743d310e5c1c43be69878fd04a69752b78006c49dbb97b08f9b25d/punq-0.5.tar.gz", hash = "sha256:bb884bdcb0231e5e59b36db0dda8c7f606bba113566b6b0b27659967685f42de", size = 25856, upload-time = "2021-08-06T21:13:24.788Z" }
+
+[[package]]
+name = "punq"
+version = "0.6.2"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.6.2' and python_full_version < '3.8.1'",
+]
+sdist = { url = "https://files.pythonhosted.org/packages/1b/aa/d4e06056e7ceb5cd91de02b3fc7b3af83c5dc1cdd853f57ee139c43794ad/punq-0.6.2.tar.gz", hash = "sha256:4d824c92ca640feefb080c1ecdd034e37f79833b3cb88dacac38ed7e048f4dca", size = 8222, upload-time = "2022-02-17T09:16:13.762Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/76/f9/f87e431e7b4a92f042e97ea22ecfaa5069ba0a9039f2ab67b3e1bf877c27/punq-0.6.2-py3-none-any.whl", hash = "sha256:8d365bdc01038897dfcc0c9bf63bc8910a95afc46e5e427c2a7abbda7144502b", size = 7703, upload-time = "2022-02-17T09:16:12.094Z" },
+]
+
+[[package]]
+name = "punq"
+version = "0.7.0"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.8.1'",
+]
+sdist = { url = "https://files.pythonhosted.org/packages/e6/f1/c31e86ce1ab85837d8e6a6868163bae3afaef01c49d45f1bfa479c1a5b90/punq-0.7.0.tar.gz", hash = "sha256:bb7a6cc75a2e7d51b861b0e11f4830a12617b3ee33dbced9ce2be6a98ba39d63", size = 7254, upload-time = "2023-11-06T10:45:19.945Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/92/6a/c89602766d4416371eb801c3de89eda45fcea4435836ba7c01d1da88d47a/punq-0.7.0-py3-none-any.whl", hash = "sha256:7e0aca446c36a73674ec3fc078ec5e90e7a172ee349537d075ff20d73c3b1810", size = 7719, upload-time = "2023-11-06T10:45:18.118Z" },
+]
